@@ -1,6 +1,6 @@
 ---
 title: "RuinaA2025DynSim"
-description: "Homework [![pdf](media/pdf-icon.svg){height=20px}](./media/pdfs/iischomework.pdf) solutions in [![JuliaLang](media/julia-logo.svg){width=50px}](https://julialang.org) for a college course [![VideoCourse](media/youtube-logo.svg){height=20px}](https://vod.video.cornell.edu/playlist/dedicated/1_63mribxx/1_iuth5b2a) from Professor Andy Ruina [![AndyRuina](media/andy.svg){height=50px}](http://ruina.tam.cornell.edu)"
+description: "Homework solutions in Julia for Andy Ruina's dynamics course"
 title-block-banner: media/improving-ai-safety.webp
 
 format:
@@ -14,3 +14,5 @@ listing:
   page-size: 20
   filter-ui: true
 ---
+
+Homework [![pdf](media/pdf-icon.svg){height=20px}](./media/pdfs/iischomework.pdf) solutions in [![JuliaLang](media/julia-logo.svg){width=50px}](https://julialang.org) for a college course [![VideoCourse](media/youtube-logo.svg){height=20px}](https://vod.video.cornell.edu/playlist/dedicated/1_63mribxx/1_iuth5b2a) from Professor Andy Ruina [![AndyRuina](media/andy.svg){height=50px}](http://ruina.tam.cornell.edu)
